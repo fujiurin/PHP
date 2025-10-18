@@ -1,0 +1,44 @@
+/*検索押した後のCSS*/
+
+.result__content {/*メイン全体*/
+    margin: 0 auto;/*外側の余白、上下0，真ん中*/
+    padding: 60px 15px;/*内側の余白、上下60、左右15*/
+    max-width: 1230px;/*最大幅*/
+}
+
+.result-cards {/*国旗二つ分*/
+    display: flex;/*子要素を横並びにするよ*/
+    justify-content: center;/*親要素基準で真ん中に表示するよ*/
+}
+
+.result-card {
+    margin: 0 20px;/*子要素の国旗一つ分*/
+    width: 360px;/*幅*/
+    border-radius: 3px;/*角丸*/
+    box-shadow: 0 3px 6px rgba(0, 0, 0, .15);/*影*/
+}
+
+.result-card__img-wrapper {/*img全体*/
+    position: relative;
+    padding-top: 56.25%;/*親要素基準で内側の上の余白、★★★★position: relative;があることで親要素に対して相対位置となる？？*/
+}
+
+.result-card__img {/*img*/
+    position: absolute;/*絶対位置*/
+    top: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translateY(-50%);　/*上に寄せてね*/
+}
+
+.result-card__body {/*国名と時間*/
+    display: flex; /*子要素を横並びに*/
+    justify-content: space-between; /*親要素の端と端に*/
+    padding: 15px;/*内側の余白*/
+}
+
+.result-card__city,
+.result-card__time {/*国名と時間それぞれ*/
+    margin: 0;/*外側の余白なし*/
+    font-size: 18px;/*文字の大きさ*/
+}

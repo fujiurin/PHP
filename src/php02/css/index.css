@@ -1,0 +1,75 @@
+/*検索画面のメイン部分のCSS*/
+
+.search-form__content {
+    /*メイン全体*/
+    margin: 0 auto;
+    /*余白ゼロ、真ん中寄せにしている*/
+    padding: 60px 15px;
+    /*内側の余白*/
+    max-width: 1230px;
+    /*最大幅*/
+}
+
+.search-form__content-title {
+    /*タイトル*/
+    text-align: center;
+    /*真ん中寄せにしている*/
+}
+
+/*★★★★これなくても変わらなくない？？*/
+
+.search-form__heading {
+    /*タイトル全体*/
+    margin-bottom: 40px;
+    /*外側下の余白*/
+    text-align: center;
+    /*文字を真ん中にしている*/
+}
+
+.search-form {
+    /*フォームタグ全体*/
+    display: flex;
+    /*子要素である、「プルダウン」と「検索ボタン」を横並びにする*/
+    justify-content: center;
+    /*ディスプレイ：フレックスで横並びにした子要素を、親要素を基準に真ん中に配置*/
+}
+
+.search-form__item {
+    /*プルダウン全体*/
+    padding: 0 5px;
+    /*内側の余白 上下0，左右5*/
+    width: 300px;
+    /*幅*/
+}
+
+.search-form__item-select {
+    /*選択肢*/
+    padding: 10px;
+    /*内側の余白上下左右*/
+    width: 100%;
+    /*幅*/
+    height: 40px;
+    /*高さ*/
+    border: 1px solid #ddd;
+    /*枠線（一本線）/
+    border-radius: 3px;
+    /*角丸、４方向3ｐｘ*/
+
+    appearance: none;/*HTML「formタグ」を、OSごと、ブラウザごとに見た目を変化させないようにするもの？？？だとしたら、リセットCSSやってるのに？？？★★★★わからん*/
+}
+
+.search-form__button {/*「検索」ボタン全体*/
+    padding: 0 5px;/*内側の余白上下0、左右5*/
+    width: 120px;/*幅*/
+}
+
+.search-form__button-submit {/*「検索ボタン」*/
+    padding: 10px;/*内側の余白、四方向10*/
+    width: 100%;/*幅*/
+    height: 40px;/*高さ*/
+    border: none;/*検索ボタンの枠線をなくします*/
+    border-radius: 3px;/*検索ボタン角丸にします*/
+    background: #000;/*検索ボタンの背景色*/
+    color: #fff;/*「検索」の文字*/
+    cursor: pointer;/*カーソルが指になるよ*/
+}

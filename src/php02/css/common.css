@@ -1,0 +1,19 @@
+/*検索画面ヘッダーのCSS*/
+
+.header {
+    background: #000;
+}
+
+.header__inner {
+    margin: 0 auto; /*外側の余白0、真ん中寄せ*/
+    padding: 20px 15px; /*内側の余白*/
+    max-width: 1230px; /*最大の幅*/
+}
+
+.header__logo {
+    color: #fff; /*「world clock」の文字色*/
+    text-decoration: none; /*テキストの装飾を全てなくす「world clock」の文字が、a
+    タグ（リンクタグ）になっているため、その下線を消すために使用）*/
+    font-weight: bold;/*文字を太字にする*/
+    font-size: 24px;/*文字サイズ*/
+}
